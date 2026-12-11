@@ -108,7 +108,7 @@ export default function VideoSection() {
             Thư Viện Video
           </span>
           <h2 className="text-[26px] font-bold leading-[1.25] text-[#142249] sm:text-[32px] md:text-[36px]">
-            Khám phá không gian học tập <span className="text-[#F26922] sm:block">Tại EDU Việt</span>
+            Khám Phá Không Gian Học Tập <span className="text-[#F26922] sm:block">Tại EDU Việt</span>
           </h2>
           <p className="mt-2 text-[14px] leading-[1.7] text-[#697086] md:text-[15px]">
             Xem những thước phim ghi lại khoảnh khắc học tập, trải nghiệm thực tế và sự tiến bộ từng ngày của học viên.
