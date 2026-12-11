@@ -242,7 +242,7 @@ export default function CourseSection() {
               Các Chương Trình Học
             </span>
             <h2 id={headingId} className="text-3xl font-bold leading-tight text-[#142249] md:text-4xl">
-              Chương trình tiếng Anh <span className="text-[#F26922] sm:block">cho trẻ 3-12 tuổi</span>
+              Chương Trình Tiếng Anh <span className="text-[#F26922] sm:block">Cho Trẻ 3-12 Tuổi</span>
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#59647A] md:text-base">
               Lộ trình tại Edu Việt English từ làm quen tiếng Anh, học âm chữ cái
