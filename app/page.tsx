@@ -29,7 +29,7 @@ export default function Home() {
         <CourseSection />
         <PteBanner />
         <LearningOutcomeSection />
-        <TeamSection />
+        {/* <TeamSection /> */}
 
         {/* <FeedbackAchievementSection /> */}
         <GallerySection />

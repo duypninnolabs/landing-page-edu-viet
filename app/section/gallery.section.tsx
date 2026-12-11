@@ -106,8 +106,24 @@ export default function GallerySection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto space-y-3 mb-10 sm:mb-12">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight">
+        <div className="text-center max-w-2xl mx-auto space-y-3 mb-4 sm:mb-6">
+          <span
+            className="
+              text-[11px]
+              font-bold
+              uppercase
+              tracking-[0.14em]
+              text-[#F26922]
+        
+              md:text-[12px]
+              
+            "
+          >
+            Khoảnh khắc lớp học
+
+          </span>
+
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight mt-[5px]">
             Thư Viện Hình Ảnh & Hoạt Động
           </h2>
           <p className="text-slate-600 text-xs sm:text-sm">
@@ -116,15 +132,15 @@ export default function GallerySection() {
         </div>
 
         {/* Filter Tabs */}
-        <div className="flex flex-wrap items-center justify-center gap-2 mb-10">
+        <div className="flex flex-wrap items-center justify-center gap-2 mb-6">
           {tabs.map((tab) => (
             <button
               key={tab.id}
               type="button"
               onClick={() => setActiveTab(tab.id)}
               className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 cursor-pointer ${activeTab === tab.id
-                  ? "bg-[#F26922] text-white shadow-md shadow-[#F26922]/25 scale-105"
-                  : "bg-white text-slate-600 hover:bg-slate-100 border border-slate-200"
+                ? "bg-[#F26922] text-white shadow-md shadow-[#F26922]/25 scale-105"
+                : "bg-white text-slate-600 hover:bg-slate-100 border border-slate-200"
                 }`}
             >
               {tab.label}

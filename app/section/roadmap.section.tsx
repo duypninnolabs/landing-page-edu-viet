@@ -38,7 +38,7 @@ export default function RoadmapSection() {
             Lộ trình học tập
           </span>
           <h2 className="text-[26px] font-bold leading-[1.25] tracking-[-0.6px] text-[#142249] sm:text-[30px] md:text-[36px]">
-            Lộ trình tiếng Anh xuyên suốt <span className="text-[#F26922] block sm:inline">từ 3 tuổi đến lớp 9</span>
+            Lộ trình tiếng Anh xuyên suốt <span className="text-[#F26922]  sm:block">từ 3 tuổi đến lớp 9</span>
           </h2>
           <p className="mx-auto mt-2 max-w-[650px] text-[14px] leading-[1.7] text-[#697086] md:text-[15px]">
             Mỗi giai đoạn được thiết kế chuyên biệt theo tâm lý độ tuổi, năng lực tiếp thu và mục tiêu phát triển của từng học viên.
